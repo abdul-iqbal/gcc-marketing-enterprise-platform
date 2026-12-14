@@ -1,55 +1,48 @@
-# GCC Marketing Enterprise Platform
+# GCC Marketing Platform — Technical Case Study
 
-Enterprise-grade website platform personally conceived, architected, developed, tested, and deployed using OpenAI Codex-powered development workflows.
+A public, sanitized case study of the architecture and delivery approach behind [gcc-marketing.com](https://www.gcc-marketing.com/). The production source, infrastructure configuration, credentials, customer data, and operational runbooks remain private.
 
-## Overview
+## Why this repository exists
 
-The GCC Marketing platform is a large-scale business website consisting of more than 2,350 pages, custom functionality, SEO automation systems, lead management workflows, dynamic calculators, and scalable content architecture.
+This repository gives reviewers a useful view of the engineering decisions without exposing proprietary code. It is a case study, not an open-source application and not a claim that the production system can be reproduced from these files.
 
-The project demonstrates how AI-assisted software development can dramatically accelerate the delivery of enterprise-grade applications while maintaining high standards of quality, scalability, performance, and business value.
+## My contribution
 
-## My Role
+As founder and technical delivery lead, Abdul Iqbal worked across business analysis, information architecture, WordPress/PHP implementation, frontend delivery, technical SEO, performance work, testing, and deployment coordination. AI-assisted development with Codex supported implementation and review; engineering ownership and production decisions remained human-controlled.
 
-I personally led and executed:
+## System scope
 
-- Business Analysis
-- Solution Architecture
-- UX/UI Design
-- Frontend Development
-- Backend Development
-- Database Design
-- Technical SEO
-- Performance Optimization
-- Testing & Deployment
+The live platform combines:
 
-## Key Features
+- A large multilingual service and industry content estate
+- Custom WordPress theme and content structures
+- Lead-capture and inquiry workflows
+- Pricing and service calculators
+- Technical SEO templates and internal-linking structures
+- Responsive frontend behavior and performance optimization
 
-- 2,350+ Pages
-- Custom WordPress Theme
-- Dynamic Pricing Calculators
-- Lead Management Workflows
-- Inquiry Management Dashboards
-- SEO Automation
-- Custom Content Architecture
-- Mobile Responsive Design
-- Performance Optimization
+The previously reported scale of 2,350+ pages and the approximately two-month delivery timeline are project figures. They are included as contextual metrics, not independently audited benchmarks.
 
-## Technologies
+## Technology context
 
-- OpenAI Codex
-- PHP
-- WordPress
-- JavaScript
-- HTML5
-- CSS3
+- PHP and WordPress
+- JavaScript, HTML, and CSS
 - MySQL
+- OpenAI Codex-assisted development
 
-## Results
+See [architecture](docs/architecture.md), [delivery and validation](docs/delivery-and-validation.md), and the [evidence boundary](docs/evidence-boundary.md) for the technical detail a reviewer can evaluate publicly.
 
-- Enterprise-scale platform delivered in approximately 2 months
-- AI-assisted development workflow significantly accelerated implementation
-- Production-ready architecture supporting large-scale content growth
+## Public evidence
 
-## Website
+- [Live website](https://www.gcc-marketing.com/)
+- [Architecture and interface PDF](screenshots/Structural%20Diagram%20with%20Screenshot.pdf)
+- [Screenshot notes](screenshots/README.md)
 
-https://www.gcc-marketing.com
+## What is intentionally not public
+
+- Production source code and proprietary theme/plugin code
+- Environment variables, credentials, and infrastructure identifiers
+- Customer, lead, analytics, and operational data
+- Security configurations and private deployment procedures
+
+This boundary protects the business while keeping the case study technically honest.
