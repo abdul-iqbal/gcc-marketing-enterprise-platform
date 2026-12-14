@@ -46,3 +46,7 @@ See [architecture](docs/architecture.md), [delivery and validation](docs/deliver
 - Security configurations and private deployment procedures
 
 This boundary protects the business while keeping the case study technically honest.
+
+## Usage rights
+
+This repository is published for portfolio review. No license to reuse the production design, business assets, screenshots, or proprietary implementation is granted; see [LICENSE.md](LICENSE.md).
